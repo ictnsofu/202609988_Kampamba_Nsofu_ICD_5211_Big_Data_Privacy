@@ -1,0 +1,33 @@
+# Python / notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Local datasets and generated working directories
+input/
+data/
+raw/
+restricted/
+quarantine/
+private/
+secrets/
+credentials/
+mosipay_q1/
+output/
+
+# Sensitive or temporary files
+*.pem
+*.key
+*.p12
+*.pfx
+*token*
+*secret*
+*credential*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
