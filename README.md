@@ -23,8 +23,15 @@ This repository contains the reproducible Google Colab implementation and suppor
 
 The final ZIP contains the selected Q1–Q6 evidence, together with its manifest and exclusion report. The archive is a supporting evidence package; the notebook is the executable implementation.
 
-## Reproducing the notebook in Google Colab
+**Public GitHub repository:**  
+https://github.com/ictnsofu/202609988_Kampamba_Nsofu_ICD_5211_Big_Data_Privacy
 
+## Reproducing the notebook in Google Colab
+**Direct Google Colab link:**
+
+[Open the ICD 5211 assessment notebook in Google Colab](https://colab.research.google.com/github/ictnsofu/202609988_Kampamba_Nsofu_ICD_5211_Big_Data_Privacy/blob/main/notebook/202609988_Kampamba_Nsofu_ICD_5211.ipynb)
+
+The notebook is publicly accessible through the GitHub repository.
 1. Open the notebook in this repository.
 2. Select **Open in Colab** (or download the `.ipynb` file and upload it to Google Colab).
 3. Select **Runtime → Run all**.
@@ -61,7 +68,7 @@ The notebook itself is the authoritative record of setup and execution steps.
 
 ## Evidence and report
 
-The consolidated report explains the methods, results, assumptions, limitations and distinction between implemented coursework experiments and proposed production architecture. The evidence archive contains selected artefacts for Q1–Q6. Its structural verification was completed in the Colab workflow.
+The consolidated report explains the methods, results, assumptions, limitations and distinction between implemented coursework experiments and proposed production architecture. The evidence archive contains selected artefacts for Q1–Q6. Its structural verification was completed in the Colab workflow. The archive contains selected assessment evidence and excludes identified restricted account-level partitions and other designated restricted artefacts..
 
 ## Academic integrity
 
